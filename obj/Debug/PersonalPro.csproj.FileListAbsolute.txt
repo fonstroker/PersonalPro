@@ -1,0 +1,7 @@
+D:\ПАША\4 курс\МДК 02.01\PersonalPro\bin\Debug\PersonalPro.exe.config
+D:\ПАША\4 курс\МДК 02.01\PersonalPro\bin\Debug\PersonalPro.exe
+D:\ПАША\4 курс\МДК 02.01\PersonalPro\bin\Debug\PersonalPro.pdb
+D:\ПАША\4 курс\МДК 02.01\PersonalPro\obj\Debug\PersonalPro.csproj.AssemblyReference.cache
+D:\ПАША\4 курс\МДК 02.01\PersonalPro\obj\Debug\PersonalPro.csproj.CoreCompileInputs.cache
+D:\ПАША\4 курс\МДК 02.01\PersonalPro\obj\Debug\PersonalPro.exe
+D:\ПАША\4 курс\МДК 02.01\PersonalPro\obj\Debug\PersonalPro.pdb
